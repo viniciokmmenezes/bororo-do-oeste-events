@@ -1,0 +1,157 @@
+body{
+    background-color: aliceblue;
+    font-family: Arial;
+    margin: 0;
+    }
+h1{
+        color: rgb(255, 255, 255);
+        font-size: 40px;
+        text-align: center; 
+    }
+header{
+    background-color: #6d28d9;
+    color: white;
+    padding: 30px;
+    text-align: center;
+    margin: 0;
+
+}
+nav {
+    background-color: #4c1d95;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+nav a:hover {
+    background-color: #6d28d9;
+}
+
+article{
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 15px;
+    border-top: 4px solid #6d28d9;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+} 
+article img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+form {
+    padding: 20px;
+    border-radius: 10px;
+    width: 80%;
+    margin: 0 auto;
+    max-width: 650px;
+    background-color: white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+form input,form textarea, form select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    border: 1px solid #accccc;
+}
+form button {
+    background-color: purple;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+form button:hover {
+    background-color: darkviolet;
+} 
+.apresentacao { 
+    background-color: #f2f2f2;
+    text-align: center;
+    padding: 40px;
+    margin: 20px auto;
+    width: 80%;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+.apresentacao a {
+    display: inline-block;
+    background-color: purple;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+.grade-eventos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+section > h2 {
+    text-align: center;
+    color: #4c1d95;
+}
+
+section > p {
+    text-align: center;
+}
+footer {
+    background-color: #4c1d95;
+    color: white;
+    text-align: center;
+    padding: 5px;
+    margin-top: 10px;
+}
+.sobre {
+    background-color: white;
+    padding: 30px;
+    margin: 20px auto;
+    width: 80%;
+    border-radius: 15px;
+    box-sizing: border-box;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+.sobre img {
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+    border-radius: 10px;
+}
+.sobre p {
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 15px auto;
+}
+@media (max-width: 600px) {
+    h1 {
+        font-size: 28px;
+    }
+
+    article, form, .apresentacao, .sobre {
+        width: 95%;
+        box-sizing: border-box;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .grade-eventos {
+        grid-template-columns: 1fr;
+    }
+}

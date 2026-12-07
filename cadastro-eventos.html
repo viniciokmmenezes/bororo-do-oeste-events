@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Cadastro de eventos</title>
+        <link rel="stylesheet" href="estilo.css">
+
+    </head>
+    
+    <body>
+        <header>
+            <h1>Bororó do Oeste Events</h1>
+            <p>Cadastro de eventos</p>
+        </header>
+
+         <nav>
+            <a href="menu.html">Inicio</a>
+            <a href="eventos.html">Eventos</a>
+            <a href="cadastro.html">Cadastro</a>
+            <a href="cadastro-eventos.html">Cadastrar evento</a>
+
+        </nav>
+
+        <main>
+            <form id="formEvento">
+                <h2>Dados do evento</h2>
+
+                <label for="organizador">Organizador: </label>
+
+                <select name="organizador" id="organizador" required>
+                    <option value="">selecione um organizador</option>
+                </select>
+
+
+                <label for="nome-evento">Nome do evento:</label>
+                <input type="text" id="nome-evento" name="nome-evento" required>
+
+                <label for="data">Data do evento:</label>
+                <input type="date" id="data" name="data" required>
+
+                <label for="hora">Horário do evento:</label>
+                <input type="time" id="hora" name="hora" required>
+
+                <label for="local">Localização:</label>
+                
+                <select id="local" name="local" required>
+                    <option value="">Selecione a Localização</option>
+                    <option value="Shopping Bororó">Shopping Bororó</option>
+                    <option value="Praça Central">Praça Central</option>
+                    <option value="Parque Bororó">Parque Bororó</option>
+                    <option value="Centro da Cidade">Centro da Cidade</option>
+                </select>
+                
+                <label for="descricao">Descrição do evento:</label>
+                <textarea id="descricao" name="descricao" rows="5" required></textarea>
+                
+                <button type="submit">Cadastrar Evento</button>
+
+            </form>
+
+        </main>
+        <footer>
+            <p>Bororó do Oeste Events - 2026</p>
+            <p>Projeto de Web Coding</p>
+        </footer>
+        <script src="script.js"></script>
+    </body>
+</html>
